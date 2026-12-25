@@ -1,0 +1,6 @@
+/build/
+/doona-luci
+*.key
+*.dae
+*.log
+.env

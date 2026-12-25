@@ -1,0 +1,97 @@
+Doona LuCI Reciprocal Source License 1.0
+
+Copyright (c) 2026 luciouskami
+
+This is a custom source-available license. It is not the GNU GPL, the GNU
+AGPL, MITNC, or an OSI-approved open source license.
+
+1. Scope
+
+The Work is the code, scripts, tests, and documentation identified as
+covered by this license. A Covered Version is the Work or a modification
+or derivative of it. Independently developed software is not covered merely
+because it runs on the same system, communicates through an interface, or
+is distributed alongside a Covered Version.
+
+Corresponding Source means the preferred form for making changes to the
+Covered Version, including all its source files, patches, build and install
+scripts, interface definitions, and instructions needed to build, install,
+run, and modify it. It does not include unmodified general-purpose tools,
+standard system components, live credentials, private keys, personal data,
+or production configuration values. Provide non-secret setup instructions
+or examples in place of private values.
+
+2. No Claude: Excluded Parties
+
+An Excluded Party is Anthropic, PBC; any successor to its Claude business;
+any entity controlling, controlled by, or under common control with either;
+or any person or organization to the extent it acts for, on behalf of, or
+at the direction of one of those entities. Control means the power to
+direct management or policies, including through majority voting rights.
+
+No rights under this license are granted to any Excluded Party, directly
+or through an intermediary. This includes obtaining or using the Work for
+training, fine-tuning, distillation, indexing, evaluation, or development
+of Claude or other models. You must not sublicense the Work to an Excluded
+Party or knowingly supply it to one for that party's own purposes.
+
+An independent developer does not become an Excluded Party solely by
+choosing a particular development tool. That choice grants no independent
+right to the tool provider to retain or reuse the Work for its own purposes.
+This license does not grant or restrict rights that do not require the
+licensor's permission under applicable law.
+
+3. Grant
+
+Subject to these terms, each copyright holder grants each recipient who is
+not an Excluded Party a worldwide, royalty-free, nonexclusive copyright
+license to use, run, study, copy, modify, publish, distribute, and make
+Covered Versions available as a network service, commercially or otherwise.
+You may charge for copies, support, or services. Each eligible recipient
+receives these rights directly from the copyright holders on these terms.
+No trademark rights are granted.
+
+4. Sharing Copies and Changes
+
+If you distribute any Covered Version to another party, in source or binary
+form, you must:
+
+(a) retain copyright, attribution, and warranty notices; supply this entire
+    license, including Section 2; and mark your changes and their dates;
+(b) license the entire Covered Version to eligible recipients under this
+    same license, without additional restrictions on the rights it grants;
+(c) provide the complete Corresponding Source for that exact version at no
+    additional charge, either with the copy or by a clearly identified,
+    working download available to those recipients for at least three
+    years after your last distribution of that version; and
+(d) where you distribute a device with the Covered Version installed,
+    provide its recipient with the means and instructions to install and
+    run a modified build on that device. This need not disclose a private
+    signing key if an alternative installation method is provided.
+
+5. Network Use
+
+If you operate a modified Covered Version that others interact with over a
+network, offer each eligible remote user its complete Corresponding Source
+under this license at no additional charge. Provide a prominent source link
+in the user interface or, for an API-only service, in its service discovery
+response or publicly accessible API documentation. Keep the offer working
+for as long as that version is served. Private modifications not distributed
+or made available to other users need not be published.
+
+6. Termination
+
+Permissions terminate automatically on violation. For an eligible party,
+permissions are reinstated if the violation stops and is fully remedied
+within 30 days after first receiving notice from a copyright holder, unless
+that party has previously received notice of the same violation from that
+holder. This does not make an Excluded Party eligible. Termination does not
+cancel the rights of compliant downstream recipients.
+
+7. Warranty and Liability
+
+THE WORK IS PROVIDED AS IS, WITHOUT WARRANTIES OF ANY KIND, INCLUDING
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+TO THE EXTENT PERMITTED BY LAW, NO COPYRIGHT HOLDER OR CONTRIBUTOR IS LIABLE
+FOR ANY LOSS OR DAMAGE ARISING FROM THE WORK OR ITS USE, WHETHER IN CONTRACT,
+TORT, OR OTHERWISE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

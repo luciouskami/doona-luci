@@ -1,0 +1,13 @@
+{
+	"admin/services/doona": {
+		"title": "Doona",
+		"order": 61,
+		"action": {
+			"type": "view",
+			"path": "doona"
+		},
+		"depends": {
+			"acl": [ "luci-app-honk" ]
+		}
+	}
+}
